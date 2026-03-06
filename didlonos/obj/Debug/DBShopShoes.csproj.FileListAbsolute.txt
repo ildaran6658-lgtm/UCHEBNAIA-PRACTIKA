@@ -1,0 +1,79 @@
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\DBShopShoes.exe.config
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\DBShopShoes.exe
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\DBShopShoes.pdb
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\EntityFramework.dll
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\EntityFramework.xml
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\bin\Debug\ru\EntityFramework.resources.dll
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.csproj.AssemblyReference.cache
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\MainWindow.g.cs
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\App.g.cs
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes_Content.g.cs
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes_MarkupCompile.cache
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes_MarkupCompile.lref
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\MainWindow.baml
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.g.resources
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.Properties.Resources.resources
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.csproj.GenerateResource.cache
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.csproj.CoreCompileInputs.cache
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopSh.8C3751C4.Up2Date
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.exe
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.pdb
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\DBShopShoes.exe.config
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\App.baml
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\LoginWindow.g.cs
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\PageMain\PageLogin.g.cs
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\LoginWindow.baml
+S:\ИСП291\Космачев Шевцов\WPF\DBShopShoes\obj\Debug\PageMain\PageLogin.baml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.AssemblyReference.cache
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\LoginWindow.baml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\LoginWindow.g.cs
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\MainWindow.g.cs
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\PageMain\PageLogin.g.cs
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\App.g.cs
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes_Content.g.cs
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes_MarkupCompile.cache
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes_MarkupCompile.lref
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.exe
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.pdb
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\DBShopShoes.exe.config
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\DBShopShoes.exe
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\DBShopShoes.pdb
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\EntityFramework.dll
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\EntityFramework.xml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\bin\Debug\ru\EntityFramework.resources.dll
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\App.baml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\MainWindow.baml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\PageMain\PageLogin.baml
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.g.resources
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.Properties.Resources.resources
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.GenerateResource.cache
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.CoreCompileInputs.cache
+S:\ИСП291\Яцко Мельников\didlonos\didlonos\obj\Debug\DBShopSh.8C3751C4.Up2Date
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\DBShopShoes.exe.config
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\DBShopShoes.exe
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\DBShopShoes.pdb
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\EntityFramework.dll
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\EntityFramework.xml
+C:\Users\zhuma\Desktop\didlonos\didlonos\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.AssemblyReference.cache
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\LoginWindow.baml
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\MainWindow.baml
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\ProductWindow.baml
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\LoginWindow.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\MainWindow.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\PageMain\PageLogin.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\ProductWindow.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\App.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes_Content.g.cs
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes_MarkupCompile.cache
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes_MarkupCompile.lref
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\App.baml
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\PageMain\PageLogin.baml
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.g.resources
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.Properties.Resources.resources
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.GenerateResource.cache
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.csproj.CoreCompileInputs.cache
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopSh.8C3751C4.Up2Date
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.exe
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.pdb
+C:\Users\zhuma\Desktop\didlonos\didlonos\obj\Debug\DBShopShoes.exe.config
